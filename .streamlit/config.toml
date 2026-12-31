@@ -1,0 +1,12 @@
+[theme]
+base = "dark"
+primaryColor = "#5EEAD4"
+backgroundColor = "#0B0E14"
+secondaryBackgroundColor = "#0E121B"
+textColor = "#E2E8F0"
+font = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&display=swap, serif"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&display=swap, serif"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap, monospace"
+
+[theme.sidebar]
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap, sans-serif"

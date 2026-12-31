@@ -1,0 +1,9 @@
+.env
+*.db
+mailbox/context.md
+mailbox/handoff.md
+mailbox/lists.md
+.venv/
+__pycache__/
+*.pyc
+
